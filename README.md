@@ -2,6 +2,50 @@
 
 A CLI backtesting engine that consumes a Strategy Wizard style JSON file and produces metrics, trade logs, and optional charts.
 
+## Business Overview (What This Project Does)
+
+This project is a strategy research and validation platform. It turns a strategy description (JSON) into a reproducible backtest, then outputs standardized performance and risk metrics that can be reviewed by decision‑makers. It is designed for fast iteration: define rules, run tests, review results, and refine the strategy before any live deployment.
+
+In practice, it helps teams answer business questions like:
+
+- Does this trading idea have a positive edge after costs?
+- What is the risk profile (drawdown, volatility, profit factor)?
+- How does performance change across timeframes, assets, and regimes?
+- Can we communicate the results clearly to stakeholders?
+
+### Typical Users And Use Cases
+
+- **Quant researchers / analysts:** validate hypotheses, compare rule sets, and document results.
+- **Portfolio managers / traders:** evaluate strategy viability and risk constraints before live trading.
+- **Product teams / client demos:** power interactive strategy builders and showcase results via the playground.
+- **Engineering teams:** integrate the backtest engine into automated research workflows.
+
+### Business Outcomes
+
+- Faster research cycles with consistent metrics across strategies.
+- Clear, auditable reports for decision‑making and communication.
+- Reduced risk of deploying untested strategies.
+
+Note: This is a research and decision‑support tool, not a live trading system.
+
+### Business Workflow (End‑to‑End)
+
+```text
+Market Data (CSV / CCXT / yfinance)
+          |
+          v
+Strategy Definition (JSON)
+          |
+          v
+Backtest Engine
+          |
+          v
+Metrics + Trades + Equity Curve
+          |
+          v
+Decision & Iteration (Refine rules, risk, timeframe, assets)
+```
+
 This project implements its own backtest engine and signal system. It is not built on top of external backtesting frameworks like Backtrader or Zipline. The core logic lives in `engine/backtest_engine.py`.
 
 ## What Libraries Are Used
