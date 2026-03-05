@@ -1,6 +1,8 @@
 # Backtester
 
-A CLI backtesting engine that consumes a Strategy Wizard style JSON file and produces metrics, trade logs, and optional charts.
+**Text‑to‑strategy backtesting platform.** Describe a trading idea in natural language, generate a Strategy Wizard‑style JSON config, and run a custom backtest engine that outputs metrics, trades, and equity curves.
+
+If you only care about the engine, you can still run it directly with a JSON file. But the differentiator here is the text‑to‑strategy workflow that turns plain English into a runnable backtest.
 
 ## Business Overview (What This Project Does)
 
