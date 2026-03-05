@@ -1,0 +1,156 @@
+{
+  "config": {
+    "objectives": {
+      "strategyType": "trend_following",
+      "targetReturn": 15,
+      "maxDrawdown": 15,
+      "minSharpe": 1.2,
+      "riskTolerance": "medium"
+    },
+    "market": {
+      "assetClass": "crypto",
+      "assets": [
+        "BTC/USDT",
+        "ETH/USDT"
+      ],
+      "timeframe": "1h",
+      "frequency": "intra-day"
+    },
+    "indicators": {
+      "indicators": [
+        {
+          "name": "MA/EMA",
+          "enabled": true,
+          "params": {
+            "fastPeriod": 20,
+            "slowPeriod": 50
+          }
+        },
+        {
+          "name": "RSI",
+          "enabled": true,
+          "params": {
+            "period": 14,
+            "oversold": 30,
+            "overbought": 70
+          }
+        },
+        {
+          "name": "MACD",
+          "enabled": false,
+          "params": {
+            "fast": 12,
+            "slow": 26,
+            "signal": 9
+          }
+        },
+        {
+          "name": "Bollinger Bands",
+          "enabled": false,
+          "params": {
+            "period": 20,
+            "stdDev": 2
+          }
+        },
+        {
+          "name": "ATR",
+          "enabled": true,
+          "params": {
+            "period": 14
+          }
+        },
+        {
+          "name": "Stochastic",
+          "enabled": false,
+          "params": {
+            "kPeriod": 14,
+            "dPeriod": 3
+          }
+        },
+        {
+          "name": "ADX",
+          "enabled": false,
+          "params": {
+            "period": 14
+          }
+        },
+        {
+          "name": "VWAP",
+          "enabled": false,
+          "params": {}
+        },
+        {
+          "name": "OBV",
+          "enabled": false,
+          "params": {}
+        }
+      ],
+      "minVolume": 0,
+      "adxThreshold": 25
+    },
+    "rules": {
+      "entryConditions": [
+        {
+          "id": "1",
+          "indicator": "MA(20)",
+          "operator": "crosses above",
+          "value": "MA(50)",
+          "logic": "AND"
+        }
+      ],
+      "exitConditions": [
+        {
+          "id": "1",
+          "indicator": "MA(20)",
+          "operator": "crosses below",
+          "value": "MA(50)",
+          "logic": "AND"
+        }
+      ],
+      "allowShortSelling": false,
+      "allowHedging": false
+    },
+    "risk": {
+      "positionSizing": "fixed_percent",
+      "maxRiskPerTrade": 2,
+      "stopLossType": "percentage",
+      "stopLossValue": 5,
+      "takeProfitRatio": 2,
+      "maxOpenPositions": 3,
+      "maxLeverage": 1,
+      "maxCorrelation": 0.7
+    },
+    "backtest": {
+      "startDate": "2023-01-01",
+      "endDate": "2024-12-31",
+      "commissionPct": 0.1,
+      "slippagePct": 0.05,
+      "spreadBps": 2,
+      "minWinRate": 50,
+      "minProfitFactor": 1.5,
+      "minSortinoRatio": 1.5,
+      "regimes": [
+        "bull",
+        "bear",
+        "sideways"
+      ],
+      "initialCapital": 10000
+    }
+  },
+  "performance": {
+    "totalReturnPct": -14.098827699708504,
+    "annualizedReturnPct": -7.129502311487046,
+    "maxDrawdownPct": -35.916688329553445,
+    "sharpeRatio": -0.19780473965572257,
+    "sortinoRatio": -0.19079951765539738,
+    "profitFactor": 0.9327160898873058,
+    "winRatePct": 30.76923076923077,
+    "numTrades": 429,
+    "avgTradeDurationBars": 38.172494172494176,
+    "calmarRatio": -0.19850110472519972
+  },
+  "objectives": {
+    "targetReturnPct": 15,
+    "maxDrawdownPct": 15,
+    "minSharpe": 1.2,
+    "passTargetReturn": 

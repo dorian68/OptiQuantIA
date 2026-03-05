@@ -1,0 +1,82 @@
+2026-02-12 13:48:28 | INFO | __main__ | Loading market data.
+2026-02-12 13:48:29 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2025-12-31, 15min).
+2026-02-12 13:48:34 | ERROR | __main__ | Backtest failed.
+Traceback (most recent call last):
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\exchange.py", line 614, in fetch
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.binance.com/api/v3/klines?interval=15min&limit=1000&symbol=BTCUSDT&startTime=1672531200000
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\backtest.py", line 104, in main
+    run_from_config(config, output_dir, data_dir, plot=args.plot)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\backtest.py", line 26, in run_from_config
+    data_by_asset = load_market_data(config, data_dir=data_dir)
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\data\fetcher.py", line 186, in load_market_data
+    df = _fetch_ccxt(asset, start, end, timeframe)
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\data\fetcher.py", line 134, in _fetch_ccxt
+    rows = exchange.fetch_ohlcv(symbol, timeframe=timeframe, since=since, limit=limit)
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\binance.py", line 4641, in fetch_ohlcv
+    response = self.publicGetKlines(self.extend(request, params))
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\binance.py", line 11586, in request
+    response = self.fetch2(path, api, method, params, headers, body, config)
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\exchange.py", line 5022, in fetch2
+    raise e
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\exchange.py", line 5010, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\exchange.py", line 630, in fetch
+    skip_further_error_handling = self.handle_errors(http_status_code, http_status_text, url, method, headers, http_response, json_response, request_headers, request_body)
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\binance.py", line 11554, in handle_errors
+    self.throw_exactly_matched_exception(self.exceptions['exact'], error, feedback)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\venv\Lib\site-packages\ccxt\base\exchange.py", line 5427, in throw_exactly_matched_exception
+    raise exact[string](message)
+ccxt.base.errors.BadRequest: binance {"code":-1120,"msg":"Invalid interval."}
+2026-02-12 13:48:50 | INFO | __main__ | Loading market data.
+2026-02-12 13:48:50 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-12 13:50:01 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-12 13:51:09 | INFO | data.fetcher | Fetching XLM/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-12 13:52:06 | INFO | data.fetcher | Loaded market data for 3 assets.
+2026-02-12 13:52:06 | INFO | __main__ | Computing indicators for BTC/USDT (106000 rows).
+2026-02-12 13:52:06 | INFO | __main__ | Computing indicators for ETH/USDT (106000 rows).
+2026-02-12 13:52:06 | INFO | __main__ | Computing indicators for XLM/USDT (106000 rows).
+2026-02-12 13:52:06 | INFO | __main__ | Running backtest on 3 assets.
+2026-02-12 13:52:07 | INFO | engine.backtest_engine | Starting backtest loop over 106000 timestamps.
+2026-02-12 13:52:27 | INFO | engine.backtest_engine | Backtest finished. Trades: 1480 | Final cash: 1394.91
+2026-02-12 13:52:27 | INFO | __main__ | Backtest complete. Trades: 1480
+2026-02-12 13:52:28 | INFO | reports.report | Wrote report to crypto\results.json.
+2026-02-13 16:53:35 | INFO | __main__ | Loading market data.
+2026-02-13 16:53:39 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 16:55:05 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 16:56:07 | INFO | data.fetcher | Fetching XLM/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 16:57:16 | INFO | data.fetcher | Loaded market data for 3 assets.
+2026-02-13 16:57:16 | INFO | __main__ | Computing indicators for BTC/USDT (106000 rows).
+2026-02-13 16:57:17 | INFO | __main__ | Computing indicators for ETH/USDT (106000 rows).
+2026-02-13 16:57:17 | INFO | __main__ | Computing indicators for XLM/USDT (106000 rows).
+2026-02-13 16:57:17 | INFO | __main__ | Running backtest on 3 assets.
+2026-02-13 16:57:18 | INFO | engine.backtest_engine | Starting backtest loop over 106000 timestamps.
+2026-02-13 16:57:52 | INFO | engine.backtest_engine | Backtest finished. Trades: 1480 | Final cash: 1394.91
+2026-02-13 16:57:52 | INFO | __main__ | Backtest complete. Trades: 1480
+2026-02-13 16:57:54 | INFO | reports.report | Wrote report to crypto\results.json.
+2026-02-13 17:24:49 | INFO | __main__ | Loading market data.
+2026-02-13 17:24:50 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 17:26:26 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 17:27:39 | INFO | data.fetcher | Fetching XLM/USDT from binance (2023-01-01 to 2025-12-31, 15m).
+2026-02-13 17:28:48 | INFO | data.fetcher | Loaded market data for 3 assets.
+2026-02-13 17:28:48 | INFO | __main__ | Computing indicators for BTC/USDT (106000 rows).
+2026-02-13 17:28:49 | INFO | __main__ | Computing indicators for ETH/USDT (106000 rows).
+2026-02-13 17:28:49 | INFO | __main__ | Computing indicators for XLM/USDT (106000 rows).
+2026-02-13 17:28:49 | INFO | __main__ | Running backtest on 3 assets.
+2026-02-13 17:28:50 | INFO | engine.backtest_engine | Starting backtest loop over 106000 timestamps.
+2026-02-13 17:29:48 | INFO | engine.backtest_engine | Backtest finished. Trades: 1480 | Final cash: 1394.91
+2026-02-13 17:29:48 | INFO | __main__ | Backtest complete. Trades: 1480
+2026-02-13 17:29:50 | INFO | reports.report | Wrote report to crypto\results.json.

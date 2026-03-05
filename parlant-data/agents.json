@@ -1,0 +1,32 @@
+{
+  "metadata": [
+    {
+      "id": "MctZrxEJCw",
+      "creation_utc": "2026-03-04T23:33:17.743615+00:00",
+      "version": "0.5.0"
+    }
+  ],
+  "agents": [
+    {
+      "id": "ze2Aeg5WF1",
+      "version": "0.5.0",
+      "creation_utc": "2026-03-04T23:33:46.061487+00:00",
+      "name": "Default Agent",
+      "description": null,
+      "max_engine_iterations": 3,
+      "composition_mode": "fluid",
+      "message_output_mode": "block"
+    },
+    {
+      "id": "LVtvjbMFGF",
+      "version": "0.5.0",
+      "creation_utc": "2026-03-04T23:33:46.290126+00:00",
+      "name": "Strategy Wizard",
+      "description": "Conversational strategy builder for the backtester.",
+      "max_engine_iterations": 3,
+      "composition_mode": "fluid",
+      "message_output_mode": "block"
+    }
+  ],
+  "agent_tags": []
+}

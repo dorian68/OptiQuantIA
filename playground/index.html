@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Strategy Playground</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orbit"></div>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <div class="brand-title">Strategy Playground</div>
+          <div class="brand-sub">Parlant agent + backtester API</div>
+        </div>
+      </div>
+      <div class="status">
+        <span id="statusDot" class="status-dot"></span>
+        <span id="statusText">offline</span>
+      </div>
+      <div class="actions">
+        <button id="newSessionBtn" class="btn ghost">New Session</button>
+        <button id="runBacktestBtn" class="btn primary" disabled>Run Backtest</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="panel chat">
+        <div class="panel-header">
+          <div>
+            <div class="panel-title">Conversation</div>
+            <div class="panel-sub" id="sessionLabel">Session: --</div>
+          </div>
+        </div>
+        <div id="chatLog" class="chat-log"></div>
+        <div class="composer">
+          <textarea
+            id="chatInput"
+            placeholder="Describe your strategy..."
+            rows="2"
+          ></textarea>
+          <button id="sendBtn" class="btn accent">Send</button>
+        </div>
+      </section>
+
+      <section class="panel inspector">
+        <div class="panel-header">
+          <div>
+            <div class="panel-title">Strategy Output</div>
+            <div class="panel-sub">JSON, metrics, equity curve</div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <div class="card-title">Strategy JSON</div>
+            <pre id="jsonOutput" class="code-block">{}</pre>
+          </div>
+          <div class="card">
+            <div class="card-title">Backtest Metrics</div>
+            <div id="metricsGrid" class="metrics-grid"></div>
+          </div>
+          <div class="card">
+            <div class="card-title">Equity Curve</div>
+            <div class="chart-wrap">
+              <svg id="equityChart" viewBox="0 0 600 200" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="curveGlow" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#ff6b6b" />
+                    <stop offset="100%" stop-color="#ffd166" />
+                  </linearGradient>
+                </defs>
+                <path id="equityPath" d="" />
+              </svg>
+              <div id="chartEmpty" class="chart-empty">Run a backtest to see the curve.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

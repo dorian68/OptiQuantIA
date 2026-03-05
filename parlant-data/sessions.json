@@ -1,0 +1,163 @@
+{
+  "metadata": [
+    {
+      "id": "G7JhpfUYsz",
+      "creation_utc": "2026-03-04T22:41:10.810808+00:00",
+      "version": "0.9.0"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "d6epbhNayM",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-04T23:45:36.610659+00:00",
+      "customer_id": "playground-2493f056",
+      "agent_id": "LVtvjbMFGF",
+      "mode": "auto",
+      "title": "Backtester Playground",
+      "consumption_offsets": {
+        "client": 0
+      },
+      "agent_states": [],
+      "metadata": {},
+      "labels": []
+    },
+    {
+      "id": "yN15jK4wmz",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-04T23:49:35.606859+00:00",
+      "customer_id": "playground-125f1b16",
+      "agent_id": "LVtvjbMFGF",
+      "mode": "auto",
+      "title": "Backtester Playground",
+      "consumption_offsets": {
+        "client": 0
+      },
+      "agent_states": [],
+      "metadata": {},
+      "labels": []
+    },
+    {
+      "id": "7IWupS3j6q",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-05T00:55:44.951582+00:00",
+      "customer_id": "playground-5d1843c3",
+      "agent_id": "LVtvjbMFGF",
+      "mode": "auto",
+      "title": "Backtester Playground",
+      "consumption_offsets": {
+        "client": 0
+      },
+      "agent_states": [],
+      "metadata": {},
+      "labels": []
+    }
+  ],
+  "events": [
+    {
+      "id": "SIaBGT8OwE",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-04T23:45:45.105546+00:00",
+      "session_id": "d6epbhNayM",
+      "source": "customer",
+      "kind": "message",
+      "offset": 0,
+      "trace_id": "3b0c3e78b3fc4ca69b74dfa02c80ac50",
+      "data": {
+        "message": "what can you do for me",
+        "participant": {
+          "id": "playground-2493f056",
+          "display_name": "playground-2493f056"
+        },
+        "flagged": false,
+        "tags": []
+      },
+      "metadata": null,
+      "deleted": false
+    },
+    {
+      "id": "m3WsdCBvMw",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-04T23:49:42.360201+00:00",
+      "session_id": "yN15jK4wmz",
+      "source": "customer",
+      "kind": "message",
+      "offset": 0,
+      "trace_id": "4fbc40ac064a4224bd5984d1f1a6157e",
+      "data": {
+        "message": "what can you do",
+        "participant": {
+          "id": "playground-125f1b16",
+          "display_name": "playground-125f1b16"
+        },
+        "flagged": false,
+        "tags": []
+      },
+      "metadata": null,
+      "deleted": false
+    },
+    {
+      "id": "Jut6wO515k",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-04T23:49:59.636565+00:00",
+      "session_id": "yN15jK4wmz",
+      "source": "customer",
+      "kind": "message",
+      "offset": 1,
+      "trace_id": "e0ccf04bee744e9bba06a5ca6c6aa468",
+      "data": {
+        "message": "k",
+        "participant": {
+          "id": "playground-125f1b16",
+          "display_name": "playground-125f1b16"
+        },
+        "flagged": false,
+        "tags": []
+      },
+      "metadata": null,
+      "deleted": false
+    },
+    {
+      "id": "nkspaSLpKZ",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-05T00:56:05.829875+00:00",
+      "session_id": "7IWupS3j6q",
+      "source": "customer",
+      "kind": "message",
+      "offset": 0,
+      "trace_id": "1d4faef1c272433aaca38a03602165e7",
+      "data": {
+        "message": "propose moi une strategie",
+        "participant": {
+          "id": "playground-5d1843c3",
+          "display_name": "playground-5d1843c3"
+        },
+        "flagged": false,
+        "tags": []
+      },
+      "metadata": null,
+      "deleted": false
+    },
+    {
+      "id": "VPeEqowGNj",
+      "version": "0.9.0",
+      "creation_utc": "2026-03-05T00:57:27.951250+00:00",
+      "session_id": "7IWupS3j6q",
+      "source": "customer",
+      "kind": "message",
+      "offset": 1,
+      "trace_id": "8f2dd7b53ddb46309a36ec83a84966e5",
+      "data": {
+        "message": "what do you mean ?",
+        "participant": {
+          "id": "playground-5d1843c3",
+          "display_name": "playground-5d1843c3"
+        },
+        "flagged": false,
+        "tags": []
+      },
+      "metadata": null,
+      "deleted": false
+    }
+  ]
+}

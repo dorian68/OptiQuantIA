@@ -1,0 +1,11 @@
+2026-02-12 13:43:53 | INFO | __main__ | Loading market data.
+2026-02-12 13:43:54 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 13:44:08 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 13:44:22 | INFO | data.fetcher | Loaded market data for 2 assets.
+2026-02-12 13:44:22 | INFO | __main__ | Computing indicators for BTC/USDT (18000 rows).
+2026-02-12 13:44:22 | INFO | __main__ | Computing indicators for ETH/USDT (18000 rows).
+2026-02-12 13:44:22 | INFO | __main__ | Running backtest on 2 assets.
+2026-02-12 13:44:22 | INFO | engine.backtest_engine | Starting backtest loop over 18000 timestamps.
+2026-02-12 13:44:25 | INFO | engine.backtest_engine | Backtest finished. Trades: 429 | Final cash: 5227.66
+2026-02-12 13:44:25 | INFO | __main__ | Backtest complete. Trades: 429
+2026-02-12 13:44:25 | INFO | reports.report | Wrote report to reports_2\results.json.

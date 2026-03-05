@@ -1,0 +1,58 @@
+2026-02-12 00:46:06 | INFO | __main__ | Loading market data.
+2026-02-12 00:46:08 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 00:46:27 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 00:46:45 | INFO | data.fetcher | Loaded market data for 2 assets.
+2026-02-12 00:46:45 | INFO | __main__ | Computing indicators for BTC/USDT (18000 rows).
+2026-02-12 00:46:46 | INFO | __main__ | Computing indicators for ETH/USDT (18000 rows).
+2026-02-12 00:46:46 | INFO | __main__ | Running backtest on 2 assets.
+2026-02-12 00:46:46 | INFO | engine.backtest_engine | Starting backtest loop over 18000 timestamps.
+2026-02-12 00:46:53 | INFO | engine.backtest_engine | Backtest finished. Trades: 429 | Final cash: 5227.66
+2026-02-12 00:46:53 | INFO | __main__ | Backtest complete. Trades: 429
+2026-02-12 00:46:53 | ERROR | __main__ | Backtest failed.
+Traceback (most recent call last):
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\backtest.py", line 104, in main
+    run_from_config(config, output_dir, data_dir, plot=args.plot)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\backtest.py", line 68, in run_from_config
+    write_report(report, output_dir)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\Documents\UPWORK_STRATS\PROJETS\UPWORK_PROJET_3\backtester\reports\report.py", line 41, in write_report
+    json.dump(report, f, indent=2)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Labry\anaconda3\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "C:\Users\Labry\anaconda3\Lib\json\encoder.py", line 433, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "C:\Users\Labry\anaconda3\Lib\json\encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\Labry\anaconda3\Lib\json\encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\Labry\anaconda3\Lib\json\encoder.py", line 440, in _iterencode
+    o = _default(o)
+  File "C:\Users\Labry\anaconda3\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+2026-02-12 00:49:16 | INFO | __main__ | Loading market data.
+2026-02-12 00:49:17 | INFO | data.fetcher | Fetching BTC/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 00:49:35 | INFO | data.fetcher | Fetching ETH/USDT from binance (2023-01-01 to 2024-12-31, 1h).
+2026-02-12 00:49:53 | INFO | data.fetcher | Loaded market data for 2 assets.
+2026-02-12 00:49:53 | INFO | __main__ | Computing indicators for BTC/USDT (18000 rows).
+2026-02-12 00:49:53 | INFO | __main__ | Computing indicators for ETH/USDT (18000 rows).
+2026-02-12 00:49:53 | INFO | __main__ | Running backtest on 2 assets.
+2026-02-12 00:49:53 | INFO | engine.backtest_engine | Starting backtest loop over 18000 timestamps.
+2026-02-12 00:50:00 | INFO | engine.backtest_engine | Backtest finished. Trades: 429 | Final cash: 5227.66
+2026-02-12 00:50:00 | INFO | __main__ | Backtest complete. Trades: 429
+2026-02-12 00:50:00 | INFO | reports.report | Wrote report to reports_3\results.json.
+2026-02-12 13:42:43 | INFO | __main__ | Loading market data.
+2026-02-12 13:42:46 | INFO | data.fetcher | Fetching BTC/USDT from binance (2024-12-31 to 2025-01-31, 1h).
+2026-02-12 13:42:52 | INFO | data.fetcher | Fetching ETH/USDT from binance (2024-12-31 to 2025-01-31, 1h).
+2026-02-12 13:42:56 | INFO | data.fetcher | Loaded market data for 2 assets.
+2026-02-12 13:42:56 | INFO | __main__ | Computing indicators for BTC/USDT (1000 rows).
+2026-02-12 13:42:57 | INFO | __main__ | Computing indicators for ETH/USDT (1000 rows).
+2026-02-12 13:42:57 | INFO | __main__ | Running backtest on 2 assets.
+2026-02-12 13:42:57 | INFO | engine.backtest_engine | Starting backtest loop over 1000 timestamps.
+2026-02-12 13:42:57 | INFO | engine.backtest_engine | Backtest finished. Trades: 13 | Final cash: 5340.17
+2026-02-12 13:42:57 | INFO | __main__ | Backtest complete. Trades: 13
+2026-02-12 13:42:57 | INFO | reports.report | Wrote report to reports_3\results.json.

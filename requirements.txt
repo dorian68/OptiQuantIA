@@ -1,0 +1,15 @@
+﻿pandas>=2.0
+numpy>=1.24
+pandas-ta>=0.3.14b
+ccxt>=4.0.0
+yfinance>=0.2.0
+matplotlib>=3.7
+langgraph>=0.2
+langchain>=0.2
+langchain-openai>=0.1
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn>=0.30
+httpx>=0.27
+parlant>=3.2.0
+parlant-client>=3.2.0
